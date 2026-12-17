@@ -1,0 +1,5 @@
+# People who contributed to the Kutti Tamil project.
+
+Fawzar <https://github.com/fawzar> (design)
+Noto Sans Tamil: Indian Type Foundry, Tom Grace and the Monotype Design Team (base outlines and Tamil layout)
+Noto Sans: the Monotype Design Team (base Latin outlines)

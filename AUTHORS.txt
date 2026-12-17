@@ -1,0 +1,5 @@
+# This is the official list of project authors for copyright purposes.
+# Format: Name <email or URL>
+
+Fawzar <https://github.com/fawzar>
+The Noto Project Authors (Noto Sans Tamil, Noto Sans) <https://github.com/notofonts>

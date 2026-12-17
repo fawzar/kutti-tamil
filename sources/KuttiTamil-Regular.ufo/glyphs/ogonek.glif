@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonek" format="2">
+  <advance width="245"/>
+  <unicode hex="02DB"/>
+  <outline>
+    <contour>
+      <point x="141" y="-124"/>
+      <point x="143" y="-143"/>
+      <point x="153" y="-157"/>
+      <point x="170" y="-165"/>
+      <point x="189" y="-168"/>
+      <point x="207" y="-171"/>
+      <point x="218" y="-178"/>
+      <point x="221" y="-190"/>
+      <point x="216" y="-205"/>
+      <point x="202" y="-216"/>
+      <point x="182" y="-223"/>
+      <point x="159" y="-226"/>
+      <point x="136" y="-226"/>
+      <point x="114" y="-223"/>
+      <point x="94" y="-216"/>
+      <point x="77" y="-204"/>
+      <point x="64" y="-187"/>
+      <point x="57" y="-167"/>
+      <point x="55" y="-146"/>
+      <point x="57" y="-124"/>
+      <point x="65" y="-102"/>
+      <point x="75" y="-82"/>
+      <point x="88" y="-63"/>
+      <point x="100" y="-47"/>
+      <point x="113" y="-32"/>
+      <point x="124" y="-19"/>
+      <point x="137" y="-9"/>
+      <point x="152" y="-4"/>
+      <point x="167" y="-7"/>
+      <point x="179" y="-14"/>
+      <point x="182" y="-24"/>
+      <point x="177" y="-37"/>
+      <point x="168" y="-51"/>
+      <point x="159" y="-67"/>
+      <point x="151" y="-85"/>
+      <point x="144" y="-104"/>
+    </contour>
+  </outline>
+</glyph>

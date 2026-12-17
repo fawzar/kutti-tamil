@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="minute" format="2">
+  <advance width="232"/>
+  <unicode hex="2032"/>
+  <outline>
+    <contour>
+      <point x="159" y="674"/>
+      <point x="176" y="679"/>
+      <point x="196" y="680"/>
+      <point x="215" y="679"/>
+      <point x="228" y="675"/>
+      <point x="230" y="666"/>
+      <point x="222" y="652"/>
+      <point x="211" y="637"/>
+      <point x="200" y="620"/>
+      <point x="189" y="603"/>
+      <point x="179" y="586"/>
+      <point x="167" y="569"/>
+      <point x="155" y="551"/>
+      <point x="141" y="533"/>
+      <point x="126" y="515"/>
+      <point x="111" y="497"/>
+      <point x="97" y="479"/>
+      <point x="84" y="462"/>
+      <point x="73" y="447"/>
+      <point x="60" y="437"/>
+      <point x="46" y="433"/>
+      <point x="34" y="436"/>
+      <point x="28" y="446"/>
+      <point x="28" y="462"/>
+      <point x="33" y="480"/>
+      <point x="42" y="499"/>
+      <point x="53" y="518"/>
+      <point x="66" y="537"/>
+      <point x="80" y="556"/>
+      <point x="94" y="575"/>
+      <point x="107" y="593"/>
+      <point x="118" y="611"/>
+      <point x="128" y="629"/>
+      <point x="137" y="647"/>
+      <point x="146" y="663"/>
+    </contour>
+  </outline>
+</glyph>

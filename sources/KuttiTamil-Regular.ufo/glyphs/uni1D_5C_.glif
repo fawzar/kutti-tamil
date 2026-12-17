@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1D5C" format="2">
+  <advance width="328"/>
+  <unicode hex="1D5C"/>
+  <outline>
+    <contour>
+      <point x="205" y="376"/>
+      <point x="211" y="362"/>
+      <point x="225" y="350"/>
+      <point x="242" y="338"/>
+      <point x="261" y="329"/>
+      <point x="279" y="321"/>
+      <point x="295" y="314"/>
+      <point x="305" y="304"/>
+      <point x="305" y="293"/>
+      <point x="297" y="285"/>
+      <point x="283" y="282"/>
+      <point x="265" y="285"/>
+      <point x="247" y="291"/>
+      <point x="229" y="299"/>
+      <point x="211" y="309"/>
+      <point x="195" y="319"/>
+      <point x="179" y="326"/>
+      <point x="166" y="326"/>
+      <point x="154" y="319"/>
+      <point x="142" y="305"/>
+      <point x="128" y="290"/>
+      <point x="110" y="277"/>
+      <point x="90" y="266"/>
+      <point x="68" y="260"/>
+      <point x="48" y="259"/>
+      <point x="32" y="264"/>
+      <point x="23" y="275"/>
+      <point x="24" y="287"/>
+      <point x="35" y="294"/>
+      <point x="52" y="299"/>
+      <point x="71" y="306"/>
+      <point x="89" y="316"/>
+      <point x="103" y="330"/>
+      <point x="111" y="345"/>
+      <point x="111" y="360"/>
+      <point x="103" y="373"/>
+      <point x="91" y="387"/>
+      <point x="77" y="401"/>
+      <point x="65" y="418"/>
+      <point x="54" y="435"/>
+      <point x="46" y="455"/>
+      <point x="43" y="474"/>
+      <point x="44" y="494"/>
+      <point x="52" y="513"/>
+      <point x="65" y="531"/>
+      <point x="84" y="546"/>
+      <point x="105" y="557"/>
+      <point x="128" y="566"/>
+      <point x="150" y="571"/>
+      <point x="172" y="573"/>
+      <point x="192" y="574"/>
+      <point x="211" y="572"/>
+      <point x="229" y="568"/>
+      <point x="245" y="561"/>
+      <point x="258" y="551"/>
+      <point x="269" y="537"/>
+      <point x="275" y="521"/>
+      <point x="278" y="503"/>
+      <point x="277" y="485"/>
+      <point x="272" y="467"/>
+      <point x="263" y="450"/>
+      <point x="250" y="434"/>
+      <point x="236" y="419"/>
+      <point x="221" y="404"/>
+      <point x="209" y="390"/>
+    </contour>
+  </outline>
+</glyph>

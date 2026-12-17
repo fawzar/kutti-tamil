@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DDB" format="2">
+  <unicode hex="1DDB"/>
+  <outline>
+    <contour>
+      <point x="38" y="861"/>
+      <point x="57" y="866"/>
+      <point x="75" y="867"/>
+      <point x="90" y="865"/>
+      <point x="97" y="857"/>
+      <point x="94" y="847"/>
+      <point x="83" y="840"/>
+      <point x="67" y="836"/>
+      <point x="48" y="832"/>
+      <point x="29" y="826"/>
+      <point x="10" y="816"/>
+      <point x="-9" y="803"/>
+      <point x="-27" y="787"/>
+      <point x="-42" y="767"/>
+      <point x="-52" y="747"/>
+      <point x="-58" y="726"/>
+      <point x="-59" y="706"/>
+      <point x="-55" y="688"/>
+      <point x="-44" y="675"/>
+      <point x="-29" y="667"/>
+      <point x="-10" y="666"/>
+      <point x="11" y="669"/>
+      <point x="32" y="676"/>
+      <point x="49" y="687"/>
+      <point x="60" y="703"/>
+      <point x="62" y="719"/>
+      <point x="56" y="731"/>
+      <point x="44" y="736"/>
+      <point x="32" y="740"/>
+      <point x="29" y="748"/>
+      <point x="38" y="757"/>
+      <point x="54" y="765"/>
+      <point x="74" y="770"/>
+      <point x="92" y="771"/>
+      <point x="104" y="764"/>
+      <point x="110" y="750"/>
+      <point x="110" y="730"/>
+      <point x="107" y="708"/>
+      <point x="101" y="687"/>
+      <point x="91" y="669"/>
+      <point x="75" y="657"/>
+      <point x="54" y="649"/>
+      <point x="31" y="642"/>
+      <point x="9" y="637"/>
+      <point x="-12" y="634"/>
+      <point x="-32" y="632"/>
+      <point x="-50" y="634"/>
+      <point x="-67" y="641"/>
+      <point x="-81" y="652"/>
+      <point x="-93" y="667"/>
+      <point x="-100" y="686"/>
+      <point x="-103" y="706"/>
+      <point x="-102" y="728"/>
+      <point x="-97" y="750"/>
+      <point x="-88" y="771"/>
+      <point x="-74" y="790"/>
+      <point x="-57" y="808"/>
+      <point x="-38" y="823"/>
+      <point x="-19" y="835"/>
+      <point x="1" y="846"/>
+      <point x="19" y="854"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hyphen" format="2">
+  <advance width="322"/>
+  <unicode hex="002D"/>
+  <outline>
+    <contour>
+      <point x="54" y="285"/>
+      <point x="45" y="297"/>
+      <point x="41" y="315"/>
+      <point x="40" y="333"/>
+      <point x="46" y="347"/>
+      <point x="59" y="355"/>
+      <point x="76" y="360"/>
+      <point x="95" y="364"/>
+      <point x="113" y="368"/>
+      <point x="131" y="372"/>
+      <point x="149" y="374"/>
+      <point x="168" y="375"/>
+      <point x="187" y="374"/>
+      <point x="208" y="372"/>
+      <point x="228" y="367"/>
+      <point x="245" y="359"/>
+      <point x="257" y="347"/>
+      <point x="264" y="330"/>
+      <point x="267" y="313"/>
+      <point x="266" y="299"/>
+      <point x="259" y="291"/>
+      <point x="245" y="290"/>
+      <point x="229" y="293"/>
+      <point x="211" y="295"/>
+      <point x="193" y="296"/>
+      <point x="174" y="296"/>
+      <point x="154" y="294"/>
+      <point x="133" y="291"/>
+      <point x="112" y="287"/>
+      <point x="90" y="282"/>
+      <point x="70" y="280"/>
+    </contour>
+  </outline>
+</glyph>

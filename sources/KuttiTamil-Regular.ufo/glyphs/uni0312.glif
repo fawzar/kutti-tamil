@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0312" format="2">
+  <unicode hex="0312"/>
+  <outline>
+    <contour>
+      <point x="-70" y="472"/>
+      <point x="-73" y="487"/>
+      <point x="-71" y="505"/>
+      <point x="-66" y="523"/>
+      <point x="-62" y="541"/>
+      <point x="-58" y="560"/>
+      <point x="-56" y="578"/>
+      <point x="-54" y="596"/>
+      <point x="-52" y="615"/>
+      <point x="-49" y="634"/>
+      <point x="-43" y="652"/>
+      <point x="-34" y="668"/>
+      <point x="-20" y="681"/>
+      <point x="-2" y="688"/>
+      <point x="17" y="690"/>
+      <point x="30" y="686"/>
+      <point x="32" y="674"/>
+      <point x="29" y="656"/>
+      <point x="24" y="636"/>
+      <point x="21" y="616"/>
+      <point x="19" y="595"/>
+      <point x="20" y="575"/>
+      <point x="22" y="555"/>
+      <point x="25" y="535"/>
+      <point x="27" y="515"/>
+      <point x="28" y="496"/>
+      <point x="25" y="479"/>
+      <point x="16" y="466"/>
+      <point x="0" y="459"/>
+      <point x="-21" y="457"/>
+      <point x="-42" y="457"/>
+      <point x="-60" y="462"/>
+    </contour>
+  </outline>
+</glyph>

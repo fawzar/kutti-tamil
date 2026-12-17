@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="onedotenleader" format="2">
+  <advance width="500"/>
+  <unicode hex="2024"/>
+  <outline>
+    <contour>
+      <point x="200" y="55"/>
+      <point x="200" y="73"/>
+      <point x="205" y="90"/>
+      <point x="214" y="103"/>
+      <point x="228" y="111"/>
+      <point x="244" y="115"/>
+      <point x="261" y="113"/>
+      <point x="278" y="105"/>
+      <point x="292" y="92"/>
+      <point x="303" y="74"/>
+      <point x="311" y="54"/>
+      <point x="314" y="34"/>
+      <point x="311" y="17"/>
+      <point x="302" y="4"/>
+      <point x="286" y="-3"/>
+      <point x="267" y="-5"/>
+      <point x="246" y="-2"/>
+      <point x="228" y="6"/>
+      <point x="214" y="19"/>
+      <point x="204" y="36"/>
+    </contour>
+  </outline>
+</glyph>

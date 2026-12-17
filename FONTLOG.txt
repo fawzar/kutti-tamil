@@ -1,0 +1,10 @@
+Kutti Tamil — FONTLOG
+
+1.000 (2026-12-17)
+- First release.
+- Handwritten Tamil and Latin, based on Noto Sans Tamil Regular and Noto Sans
+  Regular (SIL OFL 1.1).
+- Rounded, uneven strokes; each letter has its own slant, size and baseline.
+- Full Tamil OpenType shaping kept; Google Fonts Latin Core and much of Latin
+  Extended added, with accent positioning.
+- Editable UFO drawing sources in sources/.

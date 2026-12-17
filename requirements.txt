@@ -1,0 +1,5 @@
+fonttools[woff,ufo]==4.69.1
+numpy
+scipy
+uharfbuzz
+Pillow

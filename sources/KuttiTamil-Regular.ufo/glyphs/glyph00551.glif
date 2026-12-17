@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glyph00551" format="2">
+  <advance width="332"/>
+  <outline>
+    <contour>
+      <point x="247" y="-17"/>
+      <point x="225" y="-16"/>
+      <point x="204" y="-12"/>
+      <point x="185" y="-5"/>
+      <point x="167" y="6"/>
+      <point x="150" y="19"/>
+      <point x="135" y="35"/>
+      <point x="123" y="54"/>
+      <point x="112" y="73"/>
+      <point x="103" y="93"/>
+      <point x="96" y="113"/>
+      <point x="91" y="134"/>
+      <point x="88" y="154"/>
+      <point x="85" y="175"/>
+      <point x="84" y="195"/>
+      <point x="82" y="215"/>
+      <point x="80" y="235"/>
+      <point x="78" y="255"/>
+      <point x="76" y="274"/>
+      <point x="73" y="294"/>
+      <point x="70" y="314"/>
+      <point x="68" y="333"/>
+      <point x="66" y="352"/>
+      <point x="65" y="372"/>
+      <point x="65" y="391"/>
+      <point x="67" y="410"/>
+      <point x="70" y="430"/>
+      <point x="74" y="449"/>
+      <point x="79" y="468"/>
+      <point x="85" y="486"/>
+      <point x="94" y="502"/>
+      <point x="107" y="512"/>
+      <point x="124" y="516"/>
+      <point x="143" y="517"/>
+      <point x="160" y="514"/>
+      <point x="172" y="506"/>
+      <point x="178" y="492"/>
+      <point x="178" y="474"/>
+      <point x="175" y="454"/>
+      <point x="171" y="435"/>
+      <point x="166" y="415"/>
+      <point x="161" y="395"/>
+      <point x="157" y="375"/>
+      <point x="153" y="355"/>
+      <point x="151" y="335"/>
+      <point x="150" y="314"/>
+      <point x="152" y="294"/>
+      <point x="154" y="273"/>
+      <point x="158" y="253"/>
+      <point x="162" y="232"/>
+      <point x="167" y="212"/>
+      <point x="172" y="191"/>
+      <point x="176" y="170"/>
+      <point x="179" y="149"/>
+      <point x="183" y="129"/>
+      <point x="188" y="108"/>
+      <point x="197" y="89"/>
+      <point x="211" y="72"/>
+      <point x="229" y="60"/>
+      <point x="249" y="53"/>
+      <point x="270" y="51"/>
+      <point x="291" y="50"/>
+      <point x="308" y="50"/>
+      <point x="321" y="44"/>
+      <point x="328" y="32"/>
+      <point x="329" y="16"/>
+      <point x="324" y="2"/>
+      <point x="311" y="-8"/>
+      <point x="291" y="-14"/>
+      <point x="269" y="-16"/>
+    </contour>
+  </outline>
+</glyph>
